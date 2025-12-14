@@ -1,0 +1,2 @@
+Covered: 25km | Elapsed: 1h | AvgSpeed:25.00 km/h | ReqSpeed:6.25 km/h
+Covered: 23km | Elapsed: 2h | AvgSpeed:11.50 km/h | ReqSpeed:5.40 km/h
